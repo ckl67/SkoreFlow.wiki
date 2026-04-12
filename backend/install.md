@@ -1,8 +1,6 @@
 # Contributing Guide
 
-Thank you for your interest in contributing to this project.
-
-This document explains how to set up your development environment and follow the contribution workflow.
+This document explains the step by step to set up the development environment and follow the contribution workflow for the SkoreFlow backend project.
 
 ---
 
@@ -20,6 +18,8 @@ cd skoreflow
 Make sure you have the following installed:
 
 - Go (programming language and compiler)
+- See below for specific installation instructions.
+
 
 ---
 
@@ -37,11 +37,29 @@ sudo rm -rf /usr/local/go
 ## 4. Install Go
 
 It is not recommended to install Go using snap.
+We are using the specific version 1.24.0 to ensure compatibility with our codebase and avoid potential issues with newer versions.
 
 ```bash
 wget https://go.dev/dl/go1.24.0.linux-amd64.tar.gz
 sudo tar -C /usr/local -xzf go1.24.0.linux-amd64.tar.gz
 ```
+
+Add Go to your path 
+
+```bash
+echo 'export PATH=$PATH:/usr/local/go/bin' >> ~/.bashrc
+source ~/.bashrc
+
+# To make it permanent (add to your .bashrc file):
+echo 'export PATH=$PATH:$(go env GOPATH)/bin' >> ~/.bashrc
+source ~/.bashrc
+
+# Verify installation
+go version
+go env GOPATH
+which go
+```
+
 
 ### Verify installation
 
@@ -60,29 +78,9 @@ go clean -modcache
 go mod tidy
 ```
 
-### Explanation
-
-- go clean -modcache clears the module cache  
-- go mod tidy removes unused dependencies and installs missing ones  
 
 ---
 
-## 6. Frontend Setup (React)
-
-Go to the frontend directory and install dependencies:
-
-```bash
-cd frontend
-npm install
-```
-
-Run the development server:
-
-```bash
-npm run dev
-```
-
----
 
 ## 8. Branching Strategy
 
