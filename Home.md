@@ -12,7 +12,7 @@ Whether you're new to SkoreFlow or an experienced developer, this wiki will help
 
 ### Development Environment
 
-- [Visual Studio Code settings](./environment/vscode.md)
+- [Visual Studio Code settings](./environment/vscode)
 
 
 ### Backend Installation Guides
