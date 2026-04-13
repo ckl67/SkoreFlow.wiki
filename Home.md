@@ -17,7 +17,7 @@ Whether you're new to SkoreFlow or an experienced developer, this wiki will help
 
 ### Backend Installation Guides
 
-- [SkoreFlow backend Installation](./backend/install.md)
+- [SkoreFlow backend Installation](backend/install)
 - [Automatic Code Reloading with Air](./backend/air.md)
 - [Running the Backend](./backend/run.md)
 - [Backend Testing](./backend/test.md)
